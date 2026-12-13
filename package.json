@@ -1,0 +1,49 @@
+{
+  "name": "zapier-feedkeeping",
+  "version": "1.0.0",
+  "description": "Zapier integration for Feedkeeping: publish and schedule posts to 17 social networks, and start Zaps when posts go live, fail or get scheduled.",
+  "main": "index.js",
+  "license": "MIT",
+  "author": "Visian Systems Ltd",
+  "homepage": "https://feedkeeping.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/visiansystems/zapier-feedkeeping"
+  },
+  "bugs": {
+    "url": "https://github.com/visiansystems/zapier-feedkeeping/issues"
+  },
+  "keywords": [
+    "zapier",
+    "feedkeeping",
+    "social-media",
+    "scheduling"
+  ],
+  "scripts": {
+    "test": "jest --testPathIgnorePatterns '/node_modules/' 'test/live' 'test/setup.js' 'test/fixtures.js'",
+    "test:live": "jest --testTimeout 60000 --runInBand test/live.test.js",
+    "validate": "zapier validate"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "form-data": "4.0.6",
+    "zapier-platform-core": "19.4.0",
+    "mime-types": "3.0.1"
+  },
+  "devDependencies": {
+    "jest": "^30.0.0",
+    "nock": "^14.0.0",
+    "zapier-platform-cli": "19.4.0"
+  },
+  "private": true,
+  "jest": {
+    "testEnvironment": "node",
+    "testPathIgnorePatterns": [
+      "/node_modules/",
+      "/test/setup.js",
+      "/test/fixtures.js"
+    ]
+  }
+}
