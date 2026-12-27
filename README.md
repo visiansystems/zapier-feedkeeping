@@ -1,6 +1,6 @@
 # Feedkeeping for Zapier
 
-A [Zapier](https://zapier.com) integration for [Feedkeeping](https://feedkeeping.com): publish and schedule posts to TikTok, Instagram, YouTube, LinkedIn, Facebook, X, Threads, Pinterest, Reddit, Bluesky, Google Business Profile, Discord, Telegram, Slack, Mastodon, DEV and Hashnode from any Zap, and start Zaps when a post goes live, fails or is scheduled.
+A [Zapier](https://zapier.com) integration for [Feedkeeping](https://feedkeeping.com): publish and schedule posts to LinkedIn, X, Bluesky, Discord, Telegram, Slack, Mastodon and DEV from any Zap, and start Zaps when a post goes live, fails or is scheduled. YouTube works from the Feedkeeping web app only, not through the API. TikTok, Instagram, Facebook and Threads are waiting for the networks' approval, so most accounts can't connect them yet.
 
 Built with the [Zapier Platform CLI](https://docs.zapier.com/platform/build-cli/overview) (`zapier-platform-core` 19) on the [Feedkeeping API](https://feedkeeping.com/docs) ([OpenAPI spec](https://feedkeeping.com/openapi.json)).
 

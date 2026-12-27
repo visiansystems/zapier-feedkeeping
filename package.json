@@ -1,7 +1,7 @@
 {
   "name": "zapier-feedkeeping",
   "version": "1.0.0",
-  "description": "Zapier integration for Feedkeeping: publish and schedule posts to 17 social networks, and start Zaps when posts go live, fail or get scheduled.",
+  "description": "Zapier integration for Feedkeeping: publish and schedule posts to 8 social networks, and start Zaps when posts go live, fail or get scheduled.",
   "main": "index.js",
   "license": "MIT",
   "author": "Visian Systems Ltd",
